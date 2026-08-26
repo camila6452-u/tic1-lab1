@@ -1,0 +1,15 @@
+{
+	"name": "df-ucb-sisger-camila",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "brazilsouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "f3254985-ea18-4dac-88df-f1cf2660d0fa",
+		"tenantId": "cc28633f-12b8-46cb-bc15-951dae239b4d"
+	}
+}
